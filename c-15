@@ -1,0 +1,11 @@
+#include <stdio.h>
+
+int reverseNum(int n, int rev) {
+    if (n == 0) return rev;
+    return reverseNum(n / 10, rev * 10 + (n % 10));
+}
+
+int main() {
+    printf("Reverse of 12345: %d\n", reverseNum(12345, 0));
+    return 0;
+}
