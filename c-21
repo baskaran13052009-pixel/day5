@@ -1,0 +1,22 @@
+#include <stdio.h>
+
+struct Student {
+    char name[50];
+    int marks[5];
+    int total;
+    float avg;
+    char grade;
+};
+
+int main() {
+    struct Student s = {"Arun", {85, 90, 78, 92, 88}, 0, 0, 'F'};
+    for (int i = 0; i < 5; i++) s.total += s.marks[i];
+    s.avg = s.total / 5.0;
+
+    if (s.avg >= 90) s.grade = 'A';
+    else if (s.avg >= 75) s.grade = 'B';
+    else if (s.avg >= 50) s.grade = 'C';
+
+    printf("Name: %s | Total: %d | Avg: %.2f | Grade: %c\n", s.name, s.total, s.avg, s.grade);
+    return 0;
+}
