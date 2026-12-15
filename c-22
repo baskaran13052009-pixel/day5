@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+struct Student {
+    int roll;
+    char name[50];
+    int total;
+};
+
+int main() {
+    struct Student s[3] = {{1, "Ravi", 410}, {2, "Priya", 475}, {3, "Karthik", 440}};
+    int maxIdx = 0;
+    for (int i = 1; i < 3; i++) {
+        if (s[i].total > s[maxIdx].total) maxIdx = i;
+    }
+    printf("Top Scorer: %s (Roll: %d) with %d marks\n", s[maxIdx].name, s[maxIdx].roll, s[maxIdx].total);
+    return 0;
+}
