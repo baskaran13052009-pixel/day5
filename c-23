@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+struct Employee {
+    int id;
+    char name[50];
+    float basic, hra, da, gross;
+};
+
+int main() {
+    struct Employee e = {101, "Meena", 30000.0};
+    e.hra = 0.20 * e.basic; // 20% HRA
+    e.da = 0.50 * e.basic;  // 50% DA
+    e.gross = e.basic + e.hra + e.da;
+    printf("ID: %d | Name: %s | Gross Salary: %.2f\n", e.id, e.name, e.gross);
+    return 0;
+}
