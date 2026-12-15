@@ -1,0 +1,16 @@
+#include <stdio.h>
+
+struct Date {
+    int day, month, year;
+};
+
+int main() {
+    struct Date d1 = {15, 12, 2026};
+    struct Date d2 = {15, 12, 2026};
+
+    if (d1.day == d2.day && d1.month == d2.month && d1.year == d2.year)
+        printf("Dates are Equal\n");
+    else
+        printf("Dates are Not Equal\n");
+    return 0;
+}
