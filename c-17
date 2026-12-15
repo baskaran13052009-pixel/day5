@@ -1,0 +1,13 @@
+#include <stdio.h>
+
+int reverseHelper(int n, int rev) {
+    if (n == 0) return rev;
+    return reverseHelper(n / 10, rev * 10 + (n % 10));
+}
+
+int main() {
+    int num = 1221;
+    if (num == reverseHelper(num, 0)) printf("%d is Palindrome\n", num);
+    else printf("%d is Not Palindrome\n", num);
+    return 0;
+}
