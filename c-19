@@ -1,0 +1,15 @@
+#include <stdio.h>
+
+struct Student {
+    int roll;
+    char name[50];
+    float marks;
+};
+
+int main() {
+    struct Student s1;
+    printf("Enter Roll, Name, Marks: ");
+    scanf("%d %s %f", &s1.roll, s1.name, &s1.marks);
+    printf("\nRoll: %d | Name: %s | Marks: %.2f\n", s1.roll, s1.name, s1.marks);
+    return 0;
+}
